@@ -1,51 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mylez Exclusive </title>
-    <meta name="description" content="Explore Mylez Exclusive's technical skills, programming projects and exploration of information security.">
+    <meta name="description" content="Mylez Exclusive — an aspiring cybersecurity professional documenting a learning journey in technology, networking and information security.">
+    <meta name="theme-color" content="#080d16">
+    <title>Mylez Exclusive | Cybersecurity Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .about-layout {
-            display: flex;
-            align-items: center;
-            gap: 40px;
-        }
-
-        .about-layout .profile-photo {
-            flex: 0 0 200px;
-            margin: 0;
-        }
-
-        .about-text {
-            flex: 1;
-        }
-
-        @media (max-width: 700px) {
-            .about-layout {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 20px;
-            }
-
-            .about-layout .profile-photo {
-                align-self: center;
-            }
-        }
-    </style>
 </head>
-
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <!-- HEADER -->
-    <header>
-        <h1>CYBER<span>SEC</span></h1>
-
-        <!-- NAVIGATION -->
-        <nav>
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Mylez Exclusive home">CYBER<span>SEC</span></a>
+        <nav aria-label="Main navigation">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
@@ -54,149 +22,112 @@
         </nav>
     </header>
 
-    <!-- MAIN CONTENT -->
-    <main>
-
-        <!-- HOME SECTION -->
-        <section id="home">
-            <h1><span id="typing-heading"></span><span class="cursor">|</span></h1>
-            <h2> Securing the Digital World.</h2>
-
-            <p>
+    <main id="main-content">
+        <section id="home" class="hero">
+            <p class="eyebrow">CYBERSECURITY · TECHNOLOGY · CONTINUOUS LEARNING</p>
+            <h1>Mylez Exclusive</h1>
+            <h2>Securing the Digital World.</h2>
+            <p class="hero-intro">
                 Hello, I'm Mylez, an aspiring Cybersecurity Engineer,
-                building my knowledge in Technology, Networking
-                and Information Security.
+                building my knowledge in technology, networking
+                and information security.
             </p>
-
-            <a href="#projects">Explore My Projects</a>
+            <a class="primary-link" href="#projects">Explore My Projects</a>
         </section>
 
-        <!-- ABOUT SECTION -->
-        <section id="about">
+        <section id="about" class="section section-alt">
             <div class="about-layout">
-                <img src="./profile.jpg" alt="Profile photograph" class="profile-photo">
+                <img src="./profile.jpg" alt="Portrait of Mylez" class="profile-photo" width="200" height="200">
                 <div class="about-text">
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
                     <h2>About Me</h2>
-
                     <p>
-                        I am a Security Engineer passionate about
-                        Digital systems, identifying security weaknesses,
-                        Protecting information and networks.
+                        I am an aspiring cybersecurity professional passionate about
+                        digital systems, identifying security weaknesses, and
+                        protecting information and networks.
                     </p>
-
                     <p>
-                        My journey focuses on developing strong
-                        technical and practical security skills.
-                        This portfolio documents my learning journey,
-                        technical projects and continuous growth in
-                        cybersecurity.
+                        My journey focuses on developing strong technical and
+                        practical security skills. This portfolio documents my
+                        learning journey, technical interests and continuous growth
+                        in cybersecurity.
                     </p>
                 </div>
             </div>
         </section>
 
-       <!-- SKILLS SECTION -->
-<section id="skills">
+        <section id="skills" class="section">
+            <p class="eyebrow">AREAS OF LEARNING</p>
+            <h2>Technical Skills</h2>
+            <div class="skills-container">
+                <article class="skill">
+                    <h3>Networking</h3>
+                    <p>Networking and system communication protocols.</p>
+                </article>
+                <article class="skill">
+                    <h3>Programming</h3>
+                    <p>Programming languages and problem-solving.</p>
+                </article>
+                <article class="skill">
+                    <h3>Computer Systems</h3>
+                    <p>Computer architecture, operating systems and processes.</p>
+                </article>
+                <article class="skill">
+                    <h3>Information Security</h3>
+                    <p>Security principles, threats and vulnerabilities.</p>
+                </article>
+            </div>
+        </section>
 
-    <h2>Technical Skills</h2>
-
-    <div class="skills-container">
-
-        <div class="skill">
-            <h3>Networking</h3>
-            <p>Networking, System Communication Protocols.</p>
-        </div>
-
-        <div class="skill">
-            <h3>Programming</h3>
-            <p>Programming Languages and Problem-solving.</p>
-        </div>
-
-        <div class="skill">
-            <h3>Computer Systems</h3>
-            <p>Computer architecture,Operating systems and Processes.</p>
-        </div>
-
-        <div class="skill">
-            <h3>Information Security</h3>
-            <p>Security principles, threats and vulnerabilities.</p>
-        </div>
-
-    </div>
-
-</section>
-    
-<!-- PROJECTS SECTION -->
-<section id="projects">
-
-    <h2>Featured Projects</h2>
-
-    <p>
-        A collection of my technical projects,
-        practical exercises and cybersecurity research.
-    </p>
-
-    <div class="project-container">
-
-        <article class="project-card">
-            <h3> System Network</h3>
-
+        <!-- PROJECTS SECTION: intentionally unchanged; evidence and case studies will be added later. -->
+        <section id="projects" class="section section-alt">
+            <h2>Featured Projects</h2>
             <p>
-                Exploring Network architecture,
-                Communication protocol.
+                A collection of my technical projects,
+                practical exercises and cybersecurity research.
             </p>
+            <div class="project-container">
+                <article class="project-card">
+                    <h3> System Network</h3>
+                    <p>
+                        Exploring Network architecture,
+                        Communication protocol.
+                    </p>
+                    <span>Networking</span>
+                </article>
+                <article class="project-card">
+                    <h3> Programming</h3>
+                    <p>
+                      Programming languages and problem solving.
+                    </p>
+                    <span>Python</span>
+                </article>
+                <article class="project-card">
+                    <h3>Cybersecurity</h3>
+                    <p>
+                        Security principles, threats,
+                        vulnerabilities and protection.
+                    </p>
+                    <span>Cybersecurity</span>
+                </article>
+            </div>
+        </section>
 
-            <span>Networking</span>
-        </article>
-
-        <article class="project-card">
-            <h3> Programming</h3>
-
+        <section id="contact" class="section contact-section">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Get In Touch</h2>
             <p>
-              Programming languages and problem solving.
+                Interested in discussing cybersecurity,
+                technology or potential opportunities?
+                Feel free to reach out.
             </p>
-
-            <span>Python</span>
-        </article>
-
-        <article class="project-card">
-            <h3>Cybersecurity</h3>
-
-            <p>
-                Security principles, threats,
-                vulnerabilities and protection.
-            </p>
-
-            <span>Cybersecurity</span>
-        </article>
-
-    </div>
-
-</section>
-
-<!-- CONTACT SECTION -->
-<section id="contact">
-
-    <h2>Get In Touch</h2>
-
-    <p>
-        Interested in discussing cybersecurity,
-        technology or potential opportunities?
-        Feel free to reach out.
-    </p>
-
-    <a href="mailto: mylezin@icloud.com" class="contact-button">
-        Send Me an Email
-    </a>
-
-</section>
-
+            <a href="mailto:mylezin@icloud.com" class="contact-button">Send Me an Email</a>
+        </section>
     </main>
 
-    <!-- FOOTER -->
     <footer>
-      <p>© 2026 Mylez Exclusive. ALL RIGHTS RESERVED.</p>
+        <p>© <span id="current-year">2026</span> Mylez Exclusive. All rights reserved.</p>
     </footer>
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
